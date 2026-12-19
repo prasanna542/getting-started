@@ -20,7 +20,7 @@ db.init().then(() => {
     console.error(err);
     process.exit(1);
 });
-
+#JJ
 const gracefulShutdown = () => {
     db.teardown()
         .catch(() => {})
